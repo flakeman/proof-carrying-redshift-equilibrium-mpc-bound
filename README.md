@@ -1,6 +1,6 @@
 # Proof Carrying Redshift Equilibrium Mpc Bound
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25322796.svg)](https://doi.org/10.5281/zenodo.25322796)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25321569.svg)](https://doi.org/10.5281/zenodo.25321569)
 
 [![Lean 4 CI](https://github.com/flakeman/proof-carrying-redshift-equilibrium-mpc-bound/actions/workflows/lean.yml/badge.svg)](https://github.com/flakeman/proof-carrying-redshift-equilibrium-mpc-bound/actions/workflows/lean.yml) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
